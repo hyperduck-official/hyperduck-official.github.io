@@ -37,6 +37,9 @@
                    앱에 NSUserTrackingUsageDescription 이 있다.
         Pixel Truck — 예. Twofall 처럼 앱이 첫 실행 때 ATT 창을 직접 띄운다
                    (addons/pixeltruck_ios, 2026-11-09). 동의 창은 그 다음.
+        Stick Pop — 예. Pixel Truck 처럼 앱이 첫 실행 때 ATT 창을 직접 띄운다
+                   (newsticks/addons/stickpop_ios, 2026-12-07). 동의 창은 그 다음.
+                   Game Center 순위표를 쓰는 유일한 앱 → 3.1(3-1)항.
         SUDORIX  — 아니오. ATT 창도, 추적 허용 문구도 없고 IDFA 에 접근하지 않는다
                    (export_presets.cfg privacy/tracking_enabled=false).
                    그래서 5.2(5-2)항에 SUDORIX 예외를 따로 적어 두었다.
@@ -123,7 +126,7 @@
 <div class="meta">
   <div><strong>Developer</strong> KWON O DUCK</div>
   <div><strong>Contact</strong> hyperduck.com@gmail.com</div>
-  <div><strong>Effective date</strong> 2026-11-09</div>
+  <div><strong>Effective date</strong> 2026-12-07</div>
 </div>
 
 <h2>1. Scope</h2>
@@ -165,6 +168,13 @@
     <td>Google AdMob (rewarded and interstitial)</td>
     <td>None</td>
   </tr>
+
+  <tr>
+    <td>Stick Pop Puzzle</td>
+    <td><code>com.hyperduck.stickpop</code></td>
+    <td>Google AdMob (rewarded and interstitial)</td>
+    <td>Apple Game Center (leaderboards, optional — Section 3.1)</td>
+  </tr>
 </table>
 </div>
 
@@ -177,7 +187,8 @@
 <p>
   The one part of the apps that involves personal data is <strong>advertising</strong>.
   The apps show ads through Google AdMob, and Google collects certain information in
-  order to serve and measure those ads. Section 5 explains this.
+  order to serve and measure those ads. Section 5 explains this. Stick Pop also offers
+  optional leaderboards through Apple Game Center (Section 3.1).
 </p>
 
 <h2>3. Information stored on your device</h2>
@@ -204,6 +215,18 @@
 <p>
   If you use iCloud Backup, this data may be included in your device backup, which
   Apple handles under its own privacy policy.
+</p>
+
+<h3>3.1 Game Center leaderboards (Stick Pop)</h3>
+<p>
+  Stick Pop has leaderboards (daily puzzle time, season stars and total stars) provided by
+  <strong>Apple Game Center</strong>. If you are signed in to Game Center on your device,
+  the app sends these scores to Game Center and loads the rankings from it; other players
+  see your Game Center nickname and score. The developer does not receive your Apple Account
+  details, and the scores are not sent to the developer's servers. Game Center is operated
+  by Apple under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.
+  Signing in is optional: if you are not signed in, or sign out in
+  <code>Settings → Game Center</code>, no scores are sent and the game plays the same.
 </p>
 
 <h2>4. Information the apps do not collect</h2>
@@ -283,6 +306,7 @@
   <li>SUDORIX: <code>Settings → Ads &amp; Privacy</code> (the Settings tile at the bottom of the main screen)</li>
   <li>Shrink 2048: <code>Settings → Privacy → Ad preferences</code> (the gear at the top right of the main screen)</li>
   <li>Pixel Truck: <code>Settings → PRIVACY CHOICES</code> (the gear at the bottom right of the main screen)</li>
+  <li>Stick Pop: <code>Settings → Ad privacy choices</code> (the gear at the top right of the map screen)</li>
 </ul>
 <p>
   The legal basis for processing in these regions is your consent, and withdrawing
@@ -314,7 +338,8 @@
 </p>
 <p>
   Information Google collects for advertising is retained and deleted according to
-  Google's own privacy policy.
+  Google's own privacy policy. Scores sent to Game Center (Stick Pop) are kept by Apple
+  under the Apple Privacy Policy.
 </p>
 
 <h2>8. Your rights</h2>
@@ -335,8 +360,9 @@
 <h2>9. Sharing with third parties</h2>
 <p>
   The developer does not sell or rent your information. Apart from the advertising
-  provider described above (Google) and, for in-app purchases, the Apple App Store,
-  which processes the payment, it is not shared with anyone.
+  provider described above (Google), Apple Game Center for Stick Pop's leaderboards if you
+  are signed in (Section 3.1) and, for in-app purchases, the Apple App Store, which
+  processes the payment, it is not shared with anyone.
 </p>
 
 <h2>10. Changes to this policy</h2>
@@ -361,7 +387,7 @@
 <div class="meta">
   <div><strong>개발자</strong> KWON O DUCK</div>
   <div><strong>문의</strong> hyperduck.com@gmail.com</div>
-  <div><strong>시행일</strong> 2026-11-09</div>
+  <div><strong>시행일</strong> 2026-12-07</div>
 </div>
 
 <h2>1. 적용 범위</h2>
@@ -399,6 +425,13 @@
     <td>Google AdMob (보상형 · 전면)</td>
     <td>없음</td>
   </tr>
+
+  <tr>
+    <td>Stick Pop Puzzle</td>
+    <td><code>com.hyperduck.stickpop</code></td>
+    <td>Google AdMob (보상형 · 전면)</td>
+    <td>Apple Game Center (순위표, 선택 — 3-1항)</td>
+  </tr>
 </table>
 </div>
 
@@ -411,7 +444,8 @@
 <p>
   개인정보와 관련되는 부분은 <strong>광고</strong> 하나입니다. 앱은 Google AdMob 을 통해
   광고를 제공하며, 이때 Google 이 광고 제공과 측정을 위해 일정한 정보를
-  수집합니다. 아래 5항에서 자세히 설명합니다.
+  수집합니다. 아래 5항에서 자세히 설명합니다. Stick Pop 은 이 밖에 Apple Game Center 를
+  통한 순위표를 선택적으로 제공합니다(3-1항).
 </p>
 
 <h2>3. 기기에 저장되는 정보</h2>
@@ -437,6 +471,17 @@
 <p>
   iCloud 백업을 사용하시면 이 정보가 기기 백업에 포함될 수 있으며, 백업은 Apple 의
   개인정보처리방침에 따라 처리됩니다.
+</p>
+
+<h3>3-1. Game Center 순위표 (Stick Pop)</h3>
+<p>
+  Stick Pop 에는 <strong>Apple Game Center</strong> 가 제공하는 순위표(오늘의 퍼즐 시간, 시즌 별,
+  누적 별)가 있습니다. 기기에서 Game Center 에 로그인되어 있으면 앱이 이 점수를 Game Center 로
+  보내고 순위를 불러오며, 다른 이용자에게 Game Center 닉네임과 점수가 보입니다. 개발자는
+  Apple 계정 정보를 받지 않으며, 점수는 개발자의 서버로 전송되지 않습니다. Game Center 는
+  <a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보처리방침</a>에 따라 Apple 이
+  운영합니다. 로그인은 선택 사항이며, 로그인하지 않거나 <code>설정 → Game Center</code> 에서
+  로그아웃하면 점수가 전송되지 않고 게임은 똑같이 즐길 수 있습니다.
 </p>
 
 <h2>4. 앱이 수집하지 않는 정보</h2>
@@ -511,6 +556,7 @@
   <li>SUDORIX: <code>설정 → 광고 및 개인정보 설정</code> (메인 화면 맨 아래의 설정)</li>
   <li>Shrink 2048: <code>설정 → 개인정보 → 광고 동의 설정</code> (메인 화면 오른쪽 위의 톱니바퀴)</li>
   <li>Pixel Truck: <code>Settings → PRIVACY CHOICES</code> (메인 화면 오른쪽 아래의 톱니바퀴)</li>
+  <li>Stick Pop: <code>설정 → 광고 개인정보 설정</code> (지도 화면 오른쪽 위의 톱니바퀴)</li>
 </ul>
 <p>
   이 지역 이용자에 대한 개인정보 처리의 법적 근거는 이용자의 동의이며, 동의를
@@ -539,7 +585,8 @@
 </p>
 <p>
   Google 이 광고 목적으로 수집한 정보의 보관 기간과 삭제 방법은 Google 의
-  개인정보처리방침을 따릅니다.
+  개인정보처리방침을 따릅니다. Game Center 로 보낸 점수(Stick Pop)는 Apple 개인정보처리방침에
+  따라 Apple 이 보관합니다.
 </p>
 
 <h2>8. 이용자의 권리</h2>
@@ -558,8 +605,8 @@
 <h2>9. 제3자 제공</h2>
 <p>
   개발자는 이용자의 정보를 제3자에게 판매하거나 대여하지 않습니다. 앞서 설명한
-  광고 제공자(Google)와, 앱 내 구매 시 결제를 처리하는 Apple App Store 외에
-  정보를 공유하는 대상은 없습니다.
+  광고 제공자(Google), 로그인한 경우 Stick Pop 순위표를 위한 Apple Game Center(3-1항),
+  앱 내 구매 시 결제를 처리하는 Apple App Store 외에 정보를 공유하는 대상은 없습니다.
 </p>
 
 <h2>10. 방침의 변경</h2>
@@ -584,7 +631,7 @@
 <div class="meta">
   <div><strong>開発者</strong> KWON O DUCK</div>
   <div><strong>お問い合わせ</strong> hyperduck.com@gmail.com</div>
-  <div><strong>施行日</strong> 2026-11-09</div>
+  <div><strong>施行日</strong> 2026-12-07</div>
 </div>
 
 <h2>1. 適用範囲</h2>
@@ -622,6 +669,12 @@
     <td>Google AdMob（リワード・インタースティシャル）</td>
     <td>なし</td>
   </tr>
+  <tr>
+    <td>Stick Pop Puzzle</td>
+    <td><code>com.hyperduck.stickpop</code></td>
+    <td>Google AdMob（リワード・インタースティシャル）</td>
+    <td>Apple Game Center（ランキング、任意 — 第3.1項）</td>
+  </tr>
 </table>
 </div>
 
@@ -634,7 +687,8 @@
 <p>
   個人情報に関わるのは<strong>広告</strong>だけです。アプリは Google AdMob を通じて広告を
   表示し、その際 Google が広告の配信と効果測定のために一定の情報を収集します。
-  詳しくは第5項で説明します。
+  詳しくは第5項で説明します。Stick Pop はこのほか、Apple Game Center による
+  ランキングを任意で提供しています（第3.1項）。
 </p>
 
 <h2>3. 端末に保存される情報</h2>
@@ -661,6 +715,19 @@
 <p>
   iCloud バックアップをお使いの場合、これらの情報が端末のバックアップに含まれることが
   あります。バックアップは Apple のプライバシーポリシーに従って取り扱われます。
+</p>
+
+<h3>3.1 Game Center ランキング（Stick Pop）</h3>
+<p>
+  Stick Pop には <strong>Apple Game Center</strong> によるランキング（今日のパズルのタイム、
+  シーズンの星、累計の星）があります。端末で Game Center にサインインしている場合、アプリは
+  これらのスコアを Game Center に送信してランキングを読み込み、ほかのプレイヤーには
+  Game Center のニックネームとスコアが表示されます。開発者が Apple アカウントの情報を
+  受け取ることはなく、スコアが開発者のサーバーに送られることもありません。Game Center は
+  <a href="https://www.apple.com/jp/legal/privacy/">Apple のプライバシーポリシー</a>に従って
+  Apple が運営しています。サインインは任意で、サインインしていない場合や
+  <code>設定 → Game Center</code> でサインアウトした場合はスコアは送信されず、ゲームは
+  同じように遊べます。
 </p>
 
 <h2>4. アプリが収集しない情報</h2>
@@ -735,6 +802,7 @@
   <li>SUDORIX: <code>設定 → 広告とプライバシー設定</code>（メイン画面いちばん下の設定）</li>
   <li>Shrink 2048: <code>設定 → プライバシー → 広告の同意設定</code>（メイン画面右上の歯車）</li>
   <li>Pixel Truck: <code>Settings → PRIVACY CHOICES</code>（メイン画面右下の歯車）</li>
+  <li>Stick Pop: <code>設定 → 広告のプライバシー設定</code>（マップ画面右上の歯車）</li>
 </ul>
 <p>
   これらの地域における個人情報の取り扱いの法的根拠はご本人の同意であり、同意を
@@ -764,7 +832,8 @@
 </p>
 <p>
   Google が広告の目的で収集した情報の保存期間と削除方法は、Google のプライバシー
-  ポリシーに従います。
+  ポリシーに従います。Game Center に送信したスコア（Stick Pop）は、Apple のプライバシー
+  ポリシーに従って Apple が保管します。
 </p>
 
 <h2>8. 利用者の権利</h2>
@@ -783,7 +852,8 @@
 
 <h2>9. 第三者への提供</h2>
 <p>
-  開発者は利用者の情報を第三者に販売・貸与しません。前述の広告事業者（Google）と、
+  開発者は利用者の情報を第三者に販売・貸与しません。前述の広告事業者（Google）、
+  サインインしている場合の Stick Pop のランキングのための Apple Game Center（第3.1項）、
   アプリ内課金の際に決済を行う Apple App Store のほかに、情報を共有する相手は
   ありません。
 </p>
